@@ -1,0 +1,10 @@
+{
+  "name": "tphat-alpha-store",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "TPHAT ALPHA STORE starter with Supabase and Vercel server functions",
+  "dependencies": {
+    "@supabase/supabase-js": "^2.49.1"
+  }
+}

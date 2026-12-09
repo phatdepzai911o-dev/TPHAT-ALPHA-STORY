@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#0b1020">
+  <meta name="description" content="TPHAT ALPHA STORE - Cửa hàng tài khoản và sản phẩm số">
+  <title>TPHAT ALPHA STORE</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+  <script src="config.js"></script>
+  <script defer src="app.js"></script>
+</head>
+<body>
+  <div class="ambient ambient-one"></div><div class="ambient ambient-two"></div>
+  <header class="topbar">
+    <a class="brand" href="#home" aria-label="TPHAT ALPHA STORE trang chủ">
+      <span class="brand-mark">A</span>
+      <span><strong>TPHAT <i>ALPHA</i></strong><small>STORE</small></span>
+    </a>
+    <nav class="nav-links" aria-label="Điều hướng chính">
+      <a href="#store">Kho ACC</a><a href="#account">Tài khoản</a>
+    </nav>
+    <div class="header-actions">
+      <span class="balance-pill" id="headerBalance">Ví: 0đ</span>
+      <button class="btn btn-outline btn-small" id="authButton">Đăng nhập</button>
+    </div>
+  </header>
+
+  <main id="home">
+    <section class="hero section-wrap">
+      <div class="hero-copy">
+        <div class="eyebrow"><span class="pulse-dot"></span> GAME ACCOUNT MARKETPLACE</div>
+        <h1>TPHAT ALPHA<br><span>GAMING</span></h1>
+        <p>Chợ tài khoản game dành cho game thủ. Chọn acc yêu thích, xem thông tin, đặt mua và nhận thông tin bàn giao ngay trong tài khoản.</p>
+        <div class="hero-actions"><a class="btn btn-primary" href="#store">Khám phá kho ACC <span>↗</span></a><a class="text-link" href="#account">Xem ví của tôi</a></div>
+        <div class="hero-stats"><div><strong>GAME ON</strong><small>Kho tài khoản game</small></div><div><strong>Rõ thông tin</strong><small>Mô tả trước khi mua</small></div><div><strong>Tự động</strong><small>Giao acc sau thanh toán</small></div></div>
+      </div>
+      <div class="hero-art hero-art-mascot">
+        <div class="orbit orbit-a"></div><div class="orbit orbit-b"></div>
+        <div class="hero-chip chip-top">PLAYER MARKET / 2026</div>
+        <img class="hero-mascot" src="assets/anime-mascot.svg" alt="Mascot anime TPHAT ALPHA GAMING" />
+        <div class="hero-chip chip-bottom">FIND YOUR NEXT MAIN</div>
+      </div>
+    </section>
+
+    <section class="trust-strip section-wrap"><div><span class="trust-icon">01</span><span><strong>Kho acc đa game</strong><small>Tìm theo tựa game</small></span></div><div><span class="trust-icon">02</span><span><strong>Ví game thủ</strong><small>Quản lý số dư</small></span></div><div><span class="trust-icon">03</span><span><strong>Giao acc sau mua</strong><small>Xem lại đơn hàng</small></span></div></section>
+
+    <section class="section-wrap section-block" id="store">
+      <div class="section-heading"><div><div class="eyebrow">LIVE ACCOUNT DROP</div><h2>Kho tài khoản game</h2><p>Thông tin acc, giá bán và tình trạng kho được hiển thị tại từng sản phẩm.</p></div><span class="section-tag">GAMING MARKET</span></div>
+      <div class="filter-row"><div class="filter-tabs" id="categoryFilters"><button class="filter active" data-category="all">Tất cả acc</button><button class="filter" data-category="freefire">Free Fire</button><button class="filter" data-category="roblox">Roblox</button><button class="filter" data-category="lienquan">Liên Quân</button></div><span id="productCount" class="muted small-text">Đang tải sản phẩm...</span></div>
+      <div id="productGrid" class="product-grid"><div class="empty-state">Đang tải danh sách sản phẩm...</div></div>
+    </section>
+
+    <section class="section-wrap section-block wallet-info-section">
+      <div class="panel wallet-manual-info"><div class="panel-icon">₫</div><div><div class="eyebrow">PLAYER WALLET</div><h2>Ví tài khoản</h2><p>Shop hiện chưa có nạp thẻ hay ngân hàng. Chủ shop sẽ cộng hoặc trừ số dư thủ công trong trang quản trị. Khách chỉ mua được ACC khi số dư đủ.</p></div></div>
+    </section>
+
+    <section class="section-wrap section-block account-section" id="account">
+      <div class="section-heading"><div><div class="eyebrow">PLAYER PROFILE</div><h2>Khu vực game thủ</h2><p>Quản lý ví, lịch sử giao dịch và thông tin acc đã mua.</p></div><span class="section-tag">PERSONAL AREA</span></div>
+      <div class="account-grid">
+        <div class="panel profile-panel"><div class="profile-head"><div class="avatar" id="profileAvatar">A</div><div><h3 id="profileName">Chưa đăng nhập</h3><small id="profileEmail">Đăng nhập để quản lý tài khoản</small></div></div><div class="wallet-summary"><small>SỐ DƯ VÍ</small><strong id="walletBalance">0đ</strong></div><button class="btn btn-outline btn-wide" id="accountAuthButton">Đăng nhập / Đăng ký</button></div>
+        <div class="panel history-panel"><div class="panel-title"><div><h3>Lịch sử giao dịch</h3><small>Các biến động số dư gần đây</small></div><span class="live-label">LIVE LEDGER</span></div><div id="transactionList" class="history-list"><div class="empty-state">Đăng nhập để xem lịch sử.</div></div></div>
+        <div class="panel history-panel orders-panel"><div class="panel-title"><div><h3>Đơn hàng của tôi</h3><small>Sản phẩm đã mua</small></div></div><div id="orderList" class="history-list"><div class="empty-state">Đăng nhập để xem đơn hàng.</div></div></div>
+      </div>
+    </section>
+
+    <section class="section-wrap section-block admin-section hidden" id="adminPanel">
+      <div class="section-heading"><div><div class="eyebrow">STORE MANAGEMENT</div><h2>Quản trị cửa hàng</h2><p>Chỉ tài khoản quản trị mới nhìn thấy khu vực này.</p></div><span class="section-tag">ADMIN</span></div>
+      <div class="admin-grid"><form class="panel admin-form" id="productForm"><h3>Thêm sản phẩm</h3><label class="field"><span>Tên sản phẩm</span><input name="name" required maxlength="100" placeholder="Ví dụ: [Free Fire] Acc rank cao, nhiều skin"></label><label class="field"><span>Mô tả</span><textarea name="description" rows="3" maxlength="500" placeholder="Mô tả ngắn về sản phẩm"></textarea></label><div class="field-grid"><label class="field"><span>Danh mục</span><select name="category"><option value="account">Tài khoản game</option></select></label><label class="field"><span>Giá bán (đ)</span><input id="productPrice" name="price" type="number" min="1000" step="1000" required placeholder="Chọn mức giá hoặc nhập giá khác"><small>Mức giá nhanh:</small><div class="price-presets"><button class="btn btn-outline btn-small" type="button" data-price-preset="9000">9K</button><button class="btn btn-outline btn-small" type="button" data-price-preset="50000">50K</button><button class="btn btn-outline btn-small" type="button" data-price-preset="199000">199K</button></div></label></div><label class="field"><span>Link ảnh (không bắt buộc)</span><input name="image_url" type="url" placeholder="https://..."></label><label class="field"><span>Dữ liệu giao hàng, mỗi dòng là một sản phẩm</span><textarea name="stock" rows="4" required placeholder="Mỗi dòng một tài khoản / mã sản phẩm"></textarea><small>Dữ liệu này chỉ được giao cho người mua sau khi thanh toán thành công. Không đưa thông tin của người khác vào đây.</small></label><button class="btn btn-primary btn-wide" type="submit">Thêm sản phẩm</button></form><div class="panel admin-note"><div class="eyebrow">ADMIN SAFETY</div><h3>Quản lý an toàn</h3><p>Không lưu mật khẩu quản trị trong mã giao diện. Quyền admin được kiểm tra ở máy chủ.</p><p>Chủ shop có thể chọn tài khoản khách và cộng/trừ ví thủ công. Mọi thay đổi được ghi vào lịch sử giao dịch.</p><div id="adminStatus" class="notice notice-info">Chưa có thao tác quản trị.</div></div></div>
+      <div class="panel admin-wallet-panel"><div class="panel-title"><div><h3>Thành viên &amp; quản lý ví</h3><small>Danh sách tài khoản đã đăng ký trên shop</small></div><button class="btn btn-outline btn-small" id="refreshMembers" type="button">Làm mới</button></div><div class="admin-wallet-controls"><label class="field"><span>Chọn tài khoản khách</span><select id="memberSelect"><option value="">Đang tải...</option></select></label><label class="field"><span>Số tiền điều chỉnh (đ)</span><input id="walletAdjustAmount" type="number" min="1" step="1000" placeholder="Ví dụ: 9000"></label><label class="field"><span>Ghi chú</span><input id="walletAdjustNote" maxlength="120" placeholder="Ví dụ: Cộng tiền cho bạn A"></label><div class="wallet-adjust-actions"><button class="btn btn-primary" id="creditWallet" type="button">＋ Cộng tiền</button><button class="btn btn-outline" id="debitWallet" type="button">− Trừ tiền</button></div></div><div id="memberList" class="member-list"><div class="empty-state">Đăng nhập admin để xem thành viên.</div></div></div>
+    </section>
+
+    <footer class="footer section-wrap"><div class="footer-brand"><span class="brand-mark">A</span><strong>TPHAT ALPHA STORE</strong></div><p>© 2026 TPHAT ALPHA STORE. Chợ tài khoản game.</p><div><a href="#store">Kho ACC</a><a href="#account">Tài khoản</a></div></footer>
+  </main>
+
+  <dialog id="authDialog" class="auth-dialog"><form method="dialog" class="dialog-close-row"><button class="icon-button" aria-label="Đóng">×</button></form><div class="eyebrow">WELCOME BACK</div><h2 id="authTitle">Đăng nhập</h2><p class="muted" id="authSubtitle">Đăng nhập để tiếp tục sử dụng cửa hàng.</p><form id="authForm" class="auth-form"><label class="field"><span>Email</span><input id="authEmail" type="email" required autocomplete="email" placeholder="ban@email.com"></label><label class="field"><span>Mật khẩu</span><input id="authPassword" type="password" required minlength="6" autocomplete="current-password" placeholder="Ít nhất 6 ký tự"></label><button class="btn btn-primary btn-wide" id="authSubmit" type="submit">Đăng nhập</button></form><button class="switch-auth" id="switchAuth">Chưa có tài khoản? Đăng ký</button><div id="authMessage" class="form-message" role="status"></div></dialog>
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+</body>
+</html>

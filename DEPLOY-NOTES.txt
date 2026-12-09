@@ -1,0 +1,14 @@
+THU MUC TPHAT ALPHA STORE
+
+1) Mo README.md de xem huong dan.
+2) Chay supabase.sql trong Supabase SQL Editor.
+3) Sua config.js voi Supabase URL va anon/publishable key.
+4) Upload toan bo thu muc len GitHub.
+5) Import GitHub repo vao Vercel, them:
+   SUPABASE_URL
+   SUPABASE_ANON_KEY
+   SUPABASE_SERVICE_KEY
+6) Tao tai khoan, sau do cap quyen admin bang cau lenh SQL trong README.md.
+
+LUU Y: Nap the cao that CHUA hoat dong. Khong nhap ma the that vao ban demo.
+Can tai lieu API chinh thuc cua nha cung cap de hoan thien phan nay.
