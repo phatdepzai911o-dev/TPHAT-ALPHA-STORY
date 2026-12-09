@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 620 700" role="img" aria-labelledby="title desc">
+<title id="title">TPHAT ALPHA STORE anime gaming mascot</title>
+<desc id="desc">Adult anime woman with long dark hair and red highlights, wearing a black and red esports jacket and holding a game controller.</desc>
+<defs>
+ <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#172b49"/><stop offset=".55" stop-color="#10182b"/><stop offset="1" stop-color="#351226"/></linearGradient>
+ <linearGradient id="hair" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#18243a"/><stop offset=".55" stop-color="#080d19"/><stop offset="1" stop-color="#64172e"/></linearGradient>
+ <linearGradient id="jacket" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#303e58"/><stop offset=".5" stop-color="#101827"/><stop offset="1" stop-color="#a51d3d"/></linearGradient>
+ <linearGradient id="skin" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#ffe0d2"/><stop offset="1" stop-color="#d99b91"/></linearGradient>
+ <linearGradient id="controller" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#fa526b"/><stop offset="1" stop-color="#8d1738"/></linearGradient>
+ <filter id="glow"><feGaussianBlur stdDeviation="13"/></filter>
+</defs>
+<rect width="620" height="700" rx="34" fill="url(#bg)"/>
+<circle cx="315" cy="320" r="220" fill="#f52d59" opacity=".16" filter="url(#glow)"/>
+<path d="M38 550 150 440M460 75l110-48M470 590l110-95" stroke="#65d9ef" stroke-opacity=".3" stroke-width="3"/>
+<path d="M70 120h110M440 160h110M55 610h135" stroke="#ff526b" stroke-opacity=".55" stroke-width="3"/>
+<!-- long hair behind -->
+<path d="M170 260Q125 95 280 66Q450 30 485 205Q535 330 480 510L445 605 350 560 185 610Q110 470 145 350Z" fill="url(#hair)" stroke="#34435d" stroke-width="5"/>
+<path d="M175 220Q150 95 290 78Q400 60 455 170Q375 120 340 190Q270 145 220 260Z" fill="#25354d"/>
+<path d="M445 170Q510 270 460 480L420 570 395 530Q440 360 390 230Z" fill="#a21e43" opacity=".8"/>
+<!-- neck and face -->
+<path d="M258 355h112v105q-50 55-112 0Z" fill="url(#skin)"/>
+<path d="M190 205Q205 115 315 118Q425 120 425 250L410 345Q385 425 310 430Q235 420 205 340Z" fill="url(#skin)" stroke="#bd827e" stroke-width="3"/>
+<!-- bangs -->
+<path d="M190 260Q165 125 285 105Q400 83 438 205Q400 185 370 151Q350 220 310 250Q300 205 290 178Q255 250 190 260Z" fill="url(#hair)" stroke="#34435d" stroke-width="4"/>
+<path d="M205 214Q235 135 300 127" fill="none" stroke="#e94a68" stroke-width="7" stroke-linecap="round" opacity=".85"/>
+<!-- ears -->
+<path d="M197 280q-45-20-38 28 8 38 45 26M418 280q43-20 38 28-8 38-44 26" fill="url(#skin)"/>
+<!-- eyes -->
+<path d="M225 286q34-29 69 0-32 38-69 0M332 286q34-29 69 0-32 38-69 0" fill="#f8fbff"/>
+<ellipse cx="262" cy="287" rx="13" ry="19" fill="#3a9eb8"/><ellipse cx="369" cy="287" rx="13" ry="19" fill="#3a9eb8"/>
+<ellipse cx="262" cy="288" rx="6" ry="11" fill="#101a2d"/><ellipse cx="369" cy="288" rx="6" ry="11" fill="#101a2d"/>
+<circle cx="267" cy="280" r="5" fill="white"/><circle cx="374" cy="280" r="5" fill="white"/>
+<path d="M221 263q35-24 72-2M330 261q37-25 75 1" fill="none" stroke="#20253a" stroke-width="8" stroke-linecap="round"/>
+<path d="M294 340q20 14 39-1" fill="none" stroke="#a64e5a" stroke-width="4" stroke-linecap="round"/>
+<path d="M216 330q18 12 35 2M380 331q18 11 34 0" stroke="#ed8790" stroke-width="10" stroke-linecap="round" opacity=".45"/>
+<!-- shoulders and esports jacket -->
+<path d="M250 435Q190 430 145 485L92 650H528L475 485Q430 430 370 435L310 490Z" fill="url(#jacket)" stroke="#43516c" stroke-width="5"/>
+<path d="M250 438 310 490 370 438 405 650H215Z" fill="#111827" stroke="#e84361" stroke-width="5"/>
+<path d="M250 438 310 490 275 650H190L205 500Z" fill="#26354c"/>
+<path d="M370 438 310 490 345 650H430L415 500Z" fill="#1a263c"/>
+<path d="M240 458 190 515M380 458l50 57" stroke="#5bd7ed" stroke-width="7" opacity=".75"/>
+<path d="M276 530h68" stroke="#ff526b" stroke-width="6"/>
+<text x="310" y="570" fill="#f7f8ff" font-family="Arial,sans-serif" font-size="18" font-weight="700" text-anchor="middle" letter-spacing="3">ALPHA</text>
+<!-- arms and game controller -->
+<path d="M150 500Q112 540 145 585L220 620 255 575 205 540Z" fill="url(#skin)" stroke="#bd827e" stroke-width="3"/>
+<path d="M470 500Q510 540 475 585L400 620 365 575 415 540Z" fill="url(#skin)" stroke="#bd827e" stroke-width="3"/>
+<path d="M185 570Q210 535 260 555L360 555Q410 535 435 570L420 632Q408 663 380 651L342 626H278L240 651Q212 663 200 632Z" fill="url(#controller)" stroke="#ff8191" stroke-width="5"/>
+<path d="M230 590h38M249 571v38" stroke="#f8f4ff" stroke-width="7" stroke-linecap="round"/>
+<circle cx="365" cy="584" r="9" fill="#72d9e8"/><circle cx="390" cy="606" r="9" fill="#f4f5ff"/><circle cx="340" cy="608" r="9" fill="#f4f5ff"/>
+<path d="M278 610h64" stroke="#ffc0ca" stroke-width="3" opacity=".6"/>
+<!-- small graphic accents -->
+<path d="M70 280l18 18-18 18-18-18zM535 360l15 15-15 15-15-15z" fill="none" stroke="#66d9ec" stroke-width="3" opacity=".7"/>
+<text x="310" y="680" fill="#b7c7df" font-family="Arial,sans-serif" font-size="10" text-anchor="middle" letter-spacing="4">TPHAT ALPHA GAMING</text>
+</svg>
